@@ -1,0 +1,15 @@
+id = "hhwtbhacker.text-minimap"
+name = "Text Minimap"
+version = "1.1.0"
+description = "Navigate code with a text-first minimap. Shift-click to switch between glyphs and blocks. 默认显示文字，Shift 单击切换色块。"
+authors = ["Hhwtbhacker"]
+homepage = "https://github.com/Hhwtbhacker/openidea-text-minimap"
+license = "MIT"
+categories = ["tools"]
+engines.openidea = "^1.9"
+[capabilities]
+required = ["editor.read"]
+[[contributes.editorPanels]]
+id = "text-minimap"
+web = "web/index.html"
+width = 172

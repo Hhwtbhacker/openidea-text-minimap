@@ -1,0 +1,6 @@
+node_modules/
+# 构建产物：打包前用 `npm run build` 生成
+web/
+.yarn/
+*.oiplugin
+/renderer/target/
